@@ -113,6 +113,7 @@ const WorktreeSection = memo(
           }
           ahead={remote?.ahead}
           behind={remote?.behind}
+          upstreamName={remote?.upstreamName}
           changeCount={entries.length}
           expanded={isExpanded}
           showBranchInHeader={!bodyShown || !bodyMounted || isFolderRepo(owner.repo)}
